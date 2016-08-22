@@ -1,6 +1,6 @@
 Instructions for using the Action Center without Docker are archived here. These instructions are not actively maintained.
 
-### Local Setup
+## Local Setup
 
 Install system package dependencies (the below example works on Ubuntu/precise).  You need postresql 9.3 at least.
 

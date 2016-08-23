@@ -1,4 +1,4 @@
-## Typical Usage
+## Actions
 
 The Action Center supports four types of actions:
 * **Call Action**

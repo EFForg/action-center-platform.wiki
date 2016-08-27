@@ -1,5 +1,8 @@
 Instructions for using the Action Center without Docker are archived here. These instructions are not actively maintained.
 
+## Secrets
+For convenience almost all of the configuration settings have been moved into the `config/application.yml` file.  The file isn't tracked into the repo so to get started, make a copy of `config/application.yml.example` and begin filling in and generating the appropriate values.
+
 ## Local Setup
 
 Install system package dependencies (the below example works on Ubuntu/precise).  You need postresql 9.3 at least.

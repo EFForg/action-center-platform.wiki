@@ -1,6 +1,6 @@
 Instructions for using the Action Center without Docker are archived here. These instructions are not actively maintained.
 
-## Secrets
+## Environment-specific Configuration
 Secrets should be loaded into Rails application using environment variables. When running the Action Center in Docker, environment variables are set in docker-compose.yml.
 
 To run the Action Center without Docker, set the environment variables using the included [dotenv](https://github.com/bkeepers/dotenv) gem:

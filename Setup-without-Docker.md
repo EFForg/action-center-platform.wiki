@@ -1,7 +1,14 @@
 Instructions for using the Action Center without Docker are archived here. These instructions are not actively maintained.
 
 ## Secrets
-For convenience almost all of the configuration settings have been moved into the `config/application.yml` file.  The file isn't tracked into the repo so to get started, make a copy of `config/application.yml.example` and begin filling in and generating the appropriate values.
+Secrets should be loaded into Rails application using environment variables. When running the Action Center in Docker, environment variables are set in docker-compose.yml.
+
+To run the Action Center without Docker, set the environment variables using the included [dotenv](https://github.com/bkeepers/dotenv) gem:
+
+1. Create a file called `.env` in the root directory of the project.
+2. Copy the environment variables from the docker-compose.yml.example file. The environment variables are marked by `## Start of application environment variables` and `## End of application environment variables`.
+3. Replace colons with equal signs, ex. `storage = s3`.
+4. Fill in the environment variables.
 
 ## Local Setup
 

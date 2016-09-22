@@ -15,7 +15,7 @@ To run the Action Center without Docker, set the environment variables using the
 Install system package dependencies (the below example works on Ubuntu/precise).  You need postresql 9.3 at least.
 
 ```
-$  sudo apt-get install postgresql postgresql-contrib-9.3 libpq-dev libqt4-dev libqtwebkit-dev
+$  sudo apt-get install postgresql postgresql-contrib-9.3 libpq-dev libqt4-dev libqtwebkit-dev nodejs
 ```
 
 For convenience, you may configure a postgresql superuser, and then run the below commands to bring the app online.

@@ -1,8 +1,6 @@
-## Test coverage goals for new pull requests
-
 ### Bugfixes
 
-When fix a bug, write a failing test and make it pass. If the bug is urgent, try to write a test within 24 hours of fixing it.
+When fixing a bug, write a failing test and make it pass. If the bug is urgent, try to write a test within 24 hours of fixing it.
 
 ### Specs for new or updated code
 
@@ -12,9 +10,9 @@ When fix a bug, write a failing test and make it pass. If the bug is urgent, try
 - Complex view helpers should have tests
 - Views don't need tests
 
-### Behavior (Cucumber) tests for new or updated code
+### Behavioral (Cucumber) tests for new or updated code
 
-Each piece of major new functionality should have at least behavior test of the main workflow. It doesn't need to cover edge cases or multiple paths through the application.
+Each piece of major new functionality should have at least one behavioral test of the main workflow. It doesn't need to cover edge cases or multiple paths through the application.
 
 ### Testing Javascript
 

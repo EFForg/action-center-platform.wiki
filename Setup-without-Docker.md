@@ -15,7 +15,15 @@ To run the Action Center without Docker, set the environment variables using the
 Install system package dependencies (the below example works on Ubuntu/precise).  You need postresql 9.3 at least.
 
 ```
+# On Ubuntu/precise:
 $  sudo apt-get install postgresql postgresql-contrib-9.3 libpq-dev libqt4-dev libqtwebkit-dev nodejs
+
+# On OSX:
+$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" # Skip this step if you have Homebrew
+$ brew install postgresql; initdb /usr/local/var/postgres -E utf8
+$ brew install postgis; brew install qt@5.5; echo 'export PATH="$(brew --prefix qt@5.5)/bin:$PATH"' >> ~/.bashrc; brew install node
+# start postgres: details at https://www.postgresql.org/docs/9.4/static/app-pg-ctl.html
+$ pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start
 ```
 
 For convenience, you may configure a postgresql superuser, and then run the below commands to bring the app online.
@@ -24,7 +32,9 @@ For convenience, you may configure a postgresql superuser, and then run the belo
 ```
 $  sudo -u postgres bash -c "psql -c \"CREATE ROLE actioncenter PASSWORD 'CHANGEMEinproduction6f799ae4eb3d59e' SUPERUSER CREATEDB CREATEROLE INHERIT LOGIN; \""
 
-$  bundle install
+$  ruby -v
+   gem install bundler # skip this if you have bundler
+   bundle install
    rake db:create
    rake db:schema:load
    rails server

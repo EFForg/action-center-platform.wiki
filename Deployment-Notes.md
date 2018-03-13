@@ -7,4 +7,4 @@ Action Center is deployed behind Varnish HTTP cache so that the most frequent re
 
 ### CSRF protection
 
-Because content served to logged-out users may be cached in its entirety by Varnish (including authenticity tokens), CSRF protection filters are disabled for several controllers related to these pages. They can be restored if you are deploying without Varnish.
+Because content served to logged-out users may be cached in its entirety by Varnish (including authenticity tokens), the `verify_authenticity_token` filter is disabled for several controllers related to these pages. They can be restored if you are deploying without Varnish. Instead, CSRF is mitigated by checking the request's Origin header.
